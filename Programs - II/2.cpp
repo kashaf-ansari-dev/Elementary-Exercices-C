@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int n = 5;
+    int i, j, k;
+
+    for (i = 0; i < n; i++) {
+        for (k = 0; k < n - i - 1; k++) {
+            printf("  ");
+        }
+        for (j = 0; j <= i; j++) {
+            printf("%c ", 'A' + j);
+        }
+        for (j = i - 1; j >= 0; j--) {
+            printf("%c ", 'A' + j);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
